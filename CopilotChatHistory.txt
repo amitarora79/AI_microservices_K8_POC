@@ -1,0 +1,13 @@
+# Copilot Chat History
+
+1. Create a .NET 8 solution named "AIMicroservicesPOC" with three Web API projects: UserService, OrderService, PaymentService. Add Entity Framework Core, SQL Server, and Swagger for all APIs.
+2. Generate a root-level folder structure for microservices: /services for APIs, /ai-service for AI microservice (FastAPI), /ui for Angular app, /helm for AKS deployment, /.github/workflows for CI/CD pipelines.
+3. In the UserService project, create REST APIs for user registration, login, and profile retrieval using .NET 8 Web API, Entity Framework Core with SQL Server, JWT authentication for secure endpoints. Generate models, DbContext, controllers, and services.
+4. In the OrderService project, create APIs to: Create new orders, Update order status, Fetch order details. When a new order is created, publish an event to Azure Service Bus with order details.
+5. In the PaymentService project, create APIs to: Initiate payments, Fetch payment status, Process refunds. Subscribe to "order-created" events from Azure Service Bus and process payments automatically.
+6. Various troubleshooting, build, and configuration steps for all services.
+7. Request to save this chat history in the workspace.
+
+---
+
+This file contains a summary of your recent Copilot chat session for future reference.
